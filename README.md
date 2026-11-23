@@ -7,7 +7,7 @@
 
 [![Portfolio CI/CD](https://github.com/shiv677/shivanshdimri/actions/workflows/ci.yml/badge.svg)](https://github.com/shiv677/shivanshdimri/actions)
 [![Python 3.12](https://img.shields.io/badge/Python-3.12%20Production-3776ab.svg?style=flat&logo=python&logoColor=white)](https://python.org)
-[![Pytest Suite](https://img.shields.io/badge/Tests-159%20Passing%20(100%25)-brightgreen.svg?style=flat&logo=pytest&logoColor=white)](https://github.com/shiv677/shivanshdimri/actions)
+[![Pytest Suite](https://img.shields.io/badge/Tests-159%20Passing%20%28100%25%29-brightgreen.svg?style=flat&logo=pytest&logoColor=white)](https://github.com/shiv677/shivanshdimri/actions)
 [![Organization](https://img.shields.io/badge/Organization-InfoBay%20AI-blueviolet.svg?style=flat)](https://infobay.ai)
 
 ---
@@ -59,5 +59,6 @@ All 10 flagship systems feature dedicated unit test suites, automated CI workflo
 - 🌍 **Portfolio**: [https://shivanshdimri.in](https://shivanshdimri.in)
 - 🏢 **Organization**: **[InfoBay AI](https://infobay.ai)**
 - 💻 **GitHub**: [https://github.com/shiv677](https://github.com/shiv677)
+- 💼 **LinkedIn**: [shivansh-dimri](https://www.linkedin.com/in/shivansh-dimri-27820b268)
 - 📧 **Email**: [dimrishiv933@gmail.com](mailto:dimrishiv933@gmail.com)
 - 📱 **WhatsApp**: [Chat on WhatsApp](https://wa.me/918957543247)
