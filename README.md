@@ -1,14 +1,28 @@
 # 👋 Hi, I'm Shivansh Dimri
 
-🚀 **Systems Engineer & AI Architect** @ **[InfoBay AI](https://infobay.ai)**  
-🎯 Building high-throughput Python systems, autonomous AI evaluation swarms, and distributed streaming engines  
-🌐 **Live Portfolio**: [shivanshdimri.in](https://shivanshdimri.in)  
-📍 Kanpur, India
+🚀 **Associate AI Engineer & Systems Architect** @ **[InfoBay AI](https://infobay.ai)**  
+🎯 Fine-tuning open-source LLMs (Qwen2.5-Coder LoRA), architecting high-throughput Python systems, and distributed multi-agent evaluation frameworks  
+🤗 **Hugging Face**: [shivanshDIMRI](https://huggingface.co/shivanshDIMRI) &nbsp;|&nbsp; 🌐 **Live Portfolio**: [shivanshdimri.in](https://shivanshdimri.in) &nbsp;|&nbsp; 📍 Kanpur, India
 
-[![Portfolio CI/CD](https://github.com/shiv677/shivanshdimri/actions/workflows/ci.yml/badge.svg)](https://github.com/shiv677/shivanshdimri/actions)
+[![Hugging Face Model](https://img.shields.io/badge/Hugging_Face-shivanshDIMRI%2Fcode--security--auditor--qwen-FFD21E.svg?logo=huggingface&logoColor=white)](https://huggingface.co/shivanshDIMRI/code-security-auditor-qwen)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/shiv677/code-security-auditor/blob/main/demo.ipynb)
+[![Security Audit CI](https://github.com/shiv677/code-security-auditor/actions/workflows/security-audit.yml/badge.svg)](https://github.com/shiv677/code-security-auditor/actions)
 [![Python 3.12](https://img.shields.io/badge/Python-3.12%20Production-3776ab.svg?style=flat&logo=python&logoColor=white)](https://python.org)
-[![Pytest Suite](https://img.shields.io/badge/Tests-159%20Passing%20%28100%25%29-brightgreen.svg?style=flat&logo=pytest&logoColor=white)](https://github.com/shiv677/shivanshdimri/actions)
+[![NVIDIA CUDA](https://img.shields.io/badge/NVIDIA-RTX_5070_bfloat16-76B900.svg?logo=nvidia&logoColor=white)](https://huggingface.co/shivanshDIMRI/code-security-auditor-qwen)
 [![Organization](https://img.shields.io/badge/Organization-InfoBay%20AI-blueviolet.svg?style=flat)](https://infobay.ai)
+
+---
+
+## 🔥 Flagship AI Model & Open-Weights Release
+
+### 🛡️ [Code Security Auditor (Qwen2.5-Coder-1.5B LoRA)](https://github.com/shiv677/code-security-auditor)
+[![Hugging Face](https://img.shields.io/badge/🤗_Model_Hub-Live_v2_Weights-FFD21E.svg)](https://huggingface.co/shivanshDIMRI/code-security-auditor-qwen)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/shiv677/code-security-auditor/blob/main/demo.ipynb)
+
+- **What it is**: Autonomous vulnerability research and patch synthesis engine fine-tuned on Alibaba Cloud's `Qwen2.5-Coder-1.5B-Instruct` using LoRA ($r=16, \alpha=32$) on an NVIDIA GeForce RTX 5070 (Blackwell `sm_120`, PyTorch 2.11+cu128).
+- **Dataset & Scale**: 4,568 curated 3-turn ChatML CVE/CWE training traces + 240 evaluation holdouts across 10 languages (**Rust**, **Java**, **Ruby**, **PHP**, **Python**, **C/C++**, **Go**, **Solidity**).
+- **Convergence**: Training loss converged smoothly from `1.787` to **`0.03935`** in native `bfloat16`.
+- **Ecosystem**: Includes automated CLI scanner (`scripts/audit.py`), [GitHub Actions PR Security Bot](https://github.com/shiv677/code-security-auditor/blob/main/.github/workflows/security-audit.yml), pre-commit hooks, and 1-click Google Colab demo.
 
 ---
 
@@ -41,6 +55,7 @@ All 10 flagship systems feature dedicated unit test suites, automated CI workflo
 
 | Repository | Domain | Architectural Highlights | Status |
 | :--- | :--- | :--- | :--- |
+| **[code-security-auditor](https://github.com/shiv677/code-security-auditor)** | Applied LLM & Fine-Tuning | Qwen2.5-Coder LoRA (bfloat16 on RTX 5070), 4,500+ CVE/CWE traces across 10 languages, CI bot, Colab demo, live on Hugging Face | [![HF](https://img.shields.io/badge/🤗_HF-Live_v2-FFD21E.svg)](https://huggingface.co/shivanshDIMRI/code-security-auditor-qwen) [![CI](https://github.com/shiv677/code-security-auditor/actions/workflows/security-audit.yml/badge.svg)](https://github.com/shiv677/code-security-auditor/actions) |
 | **[distributed-llm-training-infra](https://github.com/shiv677/distributed-llm-training-infra)** | Distributed Training | DeepSpeed ZeRO-style sharded optimizer states, Tensor/Pipeline Parallelism, gradient accumulation, and crash checkpoint recovery | [![CI](https://github.com/shiv677/distributed-llm-training-infra/actions/workflows/tests.yml/badge.svg)](https://github.com/shiv677/distributed-llm-training-infra) |
 | **[multimodal-foundation-model](https://github.com/shiv677/multimodal-foundation-model)** | Multimodal AI | ViT patch projection, cross-modal MLP projection, causal transformer decoder, prefix-causal attention masking, and visual reasoning evaluation | [![CI](https://github.com/shiv677/multimodal-foundation-model/actions/workflows/tests.yml/badge.svg)](https://github.com/shiv677/multimodal-foundation-model) |
 | **[autonomous-multi-agent-research](https://github.com/shiv677/autonomous-multi-agent-research)** | Autonomous Agents | LangGraph-style DAG task decomposition, AST tool sandbox, persistent working memory, conflict resolution referee, and self-verification | [![CI](https://github.com/shiv677/autonomous-multi-agent-research/actions/workflows/tests.yml/badge.svg)](https://github.com/shiv677/autonomous-multi-agent-research) |
